@@ -10,7 +10,7 @@
 ```bash
 pkg update && pkg upgrade -y
 pkg install git python -y
-git clone https://github.com/TigerMahi13/TyOSINT.git
+git clone https://github.com/TigerMahi13/TyOSINT-.git
 cd TyOSINT 
 ```
 
@@ -22,7 +22,7 @@ Tell me the device ID you have gotten on your terminal and then DM me. I will gi
 
 Thank you for using this tool. Hack ethically.
 
-This tool is developed strictly for educational, research, and authorized security auditing purposes. The author and Team Bangladesh 26 are not responsible for any misuse of this software.
+⚠️⚠️This tool is developed strictly for educational, research, and authorized security auditing purposes. The author and Team Bangladesh 26 are not responsible for any misuse of this software.
 
 ## Author
 
