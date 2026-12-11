@@ -1,4 +1,4 @@
-##TyOSINT
+## TyOSINT 
 
 ## Features
 - Feature-1: Fast OSINT lookup
